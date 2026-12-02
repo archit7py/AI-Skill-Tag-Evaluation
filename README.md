@@ -236,10 +236,18 @@ ChatGPT was used to assist with:
 - Initial ground-truth annotation preparation.
 - Methodology drafting.
 - README documentation.
+  
+## Work Performed by Me
 
-- I planned the project and executed the evaluation pipeline, resolved implementation errors,
-  checked the generated outputs, and refined the project during development.
-- Then I created the report by observing the project output.
-- Then explained the structure and contents of the readme to ChatGPT and then it drafted one.
+- Set up the project structure and development environment.
+- Planned the whole project and executed the implementation.
+- Integrated and executed the Python evaluation pipeline.
+- Identified and resolved implementation errors.
+- Tested the individual modules and complete evaluation workflow.
+- Reviewed the generated evaluation results and performance metrics.
+- Used the evaluation outputs to prepare the final submission.
 
-The proposed model improvement is a recommendation and has not been experimentally implemented.
+The ground-truth annotations were initially AI-generated and require independent semantic verification against the original job descriptions.
+
+The proposed model improvement is a recommendation and was not experimentally implemented.
+
