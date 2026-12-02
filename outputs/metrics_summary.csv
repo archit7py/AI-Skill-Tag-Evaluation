@@ -1,0 +1,9 @@
+Metric,Value,Unit
+Total Job Descriptions,50.0,Count
+Correct Required Skills,150.0,Count
+Correct Optional Skills,20.0,Count
+Total Correct Tags,170.0,Count
+Total Wrong Tags,30.0,Count
+Missing Required Skills,27.0,Count
+Precision,85.0,Percentage
+Required-Skill Recall,84.75,Percentage

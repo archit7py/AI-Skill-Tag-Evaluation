@@ -1,0 +1,51 @@
+jd_id,title,pattern,skills,explanation
+JD001,Data Analyst Intern,Out-of-Taxonomy Predictions,Teamwork,The model generated tags that do not belong to the approved skill list.
+JD002,Frontend Developer Intern,Missing Required Skills,React,The model failed to identify required skills mentioned in the job description.
+JD003,Backend Developer Intern,Out-of-Taxonomy Predictions,Leadership,The model generated tags that do not belong to the approved skill list.
+JD003,Backend Developer Intern,Missing Required Skills,Git,The model failed to identify required skills mentioned in the job description.
+JD004,Content Writer Intern,Unsupported Skill Predictions,SAP,The model predicted approved skills that were not supported by the job description.
+JD005,Marketing Intern,Unsupported Skill Predictions,Machine Learning,The model predicted approved skills that were not supported by the job description.
+JD007,Finance Intern,Unsupported Skill Predictions,Kubernetes,The model predicted approved skills that were not supported by the job description.
+JD008,Machine Learning Intern,Out-of-Taxonomy Predictions,Time Management,The model generated tags that do not belong to the approved skill list.
+JD008,Machine Learning Intern,Missing Required Skills,Machine Learning,The model failed to identify required skills mentioned in the job description.
+JD009,Customer Support Intern,Missing Required Skills,Microsoft Excel,The model failed to identify required skills mentioned in the job description.
+JD010,HR Intern,Missing Required Skills,HR Operations; Interviewing,The model failed to identify required skills mentioned in the job description.
+JD011,Data Analyst Intern,Out-of-Taxonomy Predictions,Leadership,The model generated tags that do not belong to the approved skill list.
+JD012,Frontend Developer Intern,Unsupported Skill Predictions,Kubernetes,The model predicted approved skills that were not supported by the job description.
+JD013,Backend Developer Intern,Out-of-Taxonomy Predictions,Problem Solving,The model generated tags that do not belong to the approved skill list.
+JD013,Backend Developer Intern,Missing Required Skills,PostgreSQL,The model failed to identify required skills mentioned in the job description.
+JD014,Content Writer Intern,Missing Required Skills,Content Writing,The model failed to identify required skills mentioned in the job description.
+JD015,Marketing Intern,Out-of-Taxonomy Predictions,Leadership,The model generated tags that do not belong to the approved skill list.
+JD015,Marketing Intern,Missing Required Skills,Canva,The model failed to identify required skills mentioned in the job description.
+JD016,UI/UX Design Intern,Missing Required Skills,Figma,The model failed to identify required skills mentioned in the job description.
+JD018,Machine Learning Intern,Unsupported Skill Predictions,Blockchain,The model predicted approved skills that were not supported by the job description.
+JD019,Customer Support Intern,Out-of-Taxonomy Predictions,Teamwork,The model generated tags that do not belong to the approved skill list.
+JD019,Customer Support Intern,Missing Required Skills,Written English,The model failed to identify required skills mentioned in the job description.
+JD022,Frontend Developer Intern,Missing Required Skills,HTML,The model failed to identify required skills mentioned in the job description.
+JD023,Backend Developer Intern,Out-of-Taxonomy Predictions,API; Communication,The model generated tags that do not belong to the approved skill list.
+JD023,Backend Developer Intern,Missing Required Skills,REST APIs,The model failed to identify required skills mentioned in the job description.
+JD025,Marketing Intern,Unsupported Skill Predictions,Kubernetes,The model predicted approved skills that were not supported by the job description.
+JD025,Marketing Intern,Out-of-Taxonomy Predictions,Leadership,The model generated tags that do not belong to the approved skill list.
+JD026,UI/UX Design Intern,Out-of-Taxonomy Predictions,Leadership,The model generated tags that do not belong to the approved skill list.
+JD027,Finance Intern,Out-of-Taxonomy Predictions,Problem Solving,The model generated tags that do not belong to the approved skill list.
+JD027,Finance Intern,Missing Required Skills,Accounting; GST,The model failed to identify required skills mentioned in the job description.
+JD028,Machine Learning Intern,Missing Required Skills,Machine Learning,The model failed to identify required skills mentioned in the job description.
+JD029,Customer Support Intern,Missing Required Skills,Zendesk,The model failed to identify required skills mentioned in the job description.
+JD030,HR Intern,Unsupported Skill Predictions,Blockchain,The model predicted approved skills that were not supported by the job description.
+JD030,HR Intern,Out-of-Taxonomy Predictions,Leadership,The model generated tags that do not belong to the approved skill list.
+JD031,Data Analyst Intern,Out-of-Taxonomy Predictions,Communication,The model generated tags that do not belong to the approved skill list.
+JD035,Marketing Intern,Unsupported Skill Predictions,Blockchain,The model predicted approved skills that were not supported by the job description.
+JD039,Customer Support Intern,Out-of-Taxonomy Predictions,Teamwork,The model generated tags that do not belong to the approved skill list.
+JD040,HR Intern,Unsupported Skill Predictions,SAP,The model predicted approved skills that were not supported by the job description.
+JD040,HR Intern,Out-of-Taxonomy Predictions,Leadership,The model generated tags that do not belong to the approved skill list.
+JD041,Data Analyst Intern,Unsupported Skill Predictions,Machine Learning,The model predicted approved skills that were not supported by the job description.
+JD041,Data Analyst Intern,Missing Required Skills,Power BI,The model failed to identify required skills mentioned in the job description.
+JD043,Backend Developer Intern,Missing Required Skills,PostgreSQL; REST APIs,The model failed to identify required skills mentioned in the job description.
+JD044,Content Writer Intern,Unsupported Skill Predictions,SAP,The model predicted approved skills that were not supported by the job description.
+JD044,Content Writer Intern,Missing Required Skills,Copy Editing,The model failed to identify required skills mentioned in the job description.
+JD045,Marketing Intern,Out-of-Taxonomy Predictions,Social Media,The model generated tags that do not belong to the approved skill list.
+JD045,Marketing Intern,Missing Required Skills,Copywriting; Social Media Marketing,The model failed to identify required skills mentioned in the job description.
+JD046,UI/UX Design Intern,Out-of-Taxonomy Predictions,Problem Solving,The model generated tags that do not belong to the approved skill list.
+JD046,UI/UX Design Intern,Missing Required Skills,Design Systems; Figma,The model failed to identify required skills mentioned in the job description.
+JD047,Finance Intern,Unsupported Skill Predictions,SAP,The model predicted approved skills that were not supported by the job description.
+JD049,Customer Support Intern,Missing Required Skills,Customer Support; Microsoft Excel,The model failed to identify required skills mentioned in the job description.
